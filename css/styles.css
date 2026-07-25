@@ -1,0 +1,96 @@
+/* Global */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* body */
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* header */
+
+header {
+  padding: 40px 20px 24px;
+}
+
+.title {
+  text-align: center;
+}
+
+.bio {
+  text-align: center;
+  margin-top: 8px;
+  color: #555;
+}
+
+/* main */
+.accordion-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.accordion-card {
+  width: 100%;
+  max-width: 700px;
+}
+
+.accordion-head {
+  width: 100%;
+  padding: 14px 20px;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 400;
+  color: white;
+  background-color: black;
+}
+
+.accordion-head:focus-visible {
+  outline: 2px solid #888;
+  outline-offset: 2px;
+}
+
+.accordion-content {
+  display: none;
+  width: 100%;
+  background: linear-gradient(135deg, #e6edf5 0%, #b8c9da 50%, #8fa4b8 100%);
+  border-radius: 8px;
+  margin-top: 6px;
+}
+
+.accordion-content.active {
+  display: block;
+}
+
+.accordion-content p {
+  color: #555;
+  font-size: 18px;
+  font-weight: 400;
+  padding: 14px 20px;
+}
+
+/* footer */
+footer {
+  padding: 24px 20px;
+}
+footer p {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
